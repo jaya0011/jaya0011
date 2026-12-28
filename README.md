@@ -25,15 +25,6 @@ I'm a full-stack and freelance developer from Amritsar, India. I build responsiv
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,git,github,vscode" alt="Node.js, Express, MongoDB, Git, GitHub, VS Code" />
 
-## 🚀 Featured Projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**Developer Portfolio**](https://github.com/jaya0011/Tech.portfilio) | 3D hero, command palette, case studies and a contact form | Next.js, TypeScript, Tailwind CSS |
-| [**Portfolio on Loop**](https://github.com/jaya0011/adv-me) | An animated, motion-driven portfolio | Next.js, React, Three.js |
-| [**Backend API**](https://github.com/jaya0011/learnBackend) | A shop API with user authentication | Express, MongoDB, JWT |
-| [**Nike**](https://github.com/jaya0011/Nike) | A Nike-themed landing page | HTML, CSS, JavaScript |
-
 ## 📊 GitHub Stats
 
 <div align="center">
